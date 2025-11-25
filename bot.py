@@ -7,11 +7,11 @@ import pytz
 
 # BURAYA X KEY'LERİNİ YAPIŞTIR
 client = tweepy.Client(
-    bearer_token="Bearer Token",
-    consumer_key="API Key",
-    consumer_secret="API Secret Key",
-    access_token="Acces Token",
-    access_token_secret="Acces Token Street"
+    bearer_token="AAAAAAAAAAAAAAAAAAAAAI2D5gEAAAAAeVMp168WEswEHC%2B1bOTApzfIGvY%3DXBEFWzX7R6u1tUAdPmz9ZIKLgonjxast5qJjzhpA3v6plczBvG",
+    consumer_key="IcSGlSuKJ5hMhs2sL7a1YyaRk",
+    consumer_secret="ANahKDLBSiyCQ65U3vxAzwJW4DgqntzXqJZPTdrDcIpsOPNVB4y",
+    access_token="1993328479639629825-Ma5D23mtvsdDPXnV0xdoc0MZkColbV",
+    access_token_secret="XMY2xRYSEtbnJNzku2K42rHk09RaBJFHuWTzVMWOnGN5w"
 )
 
 MAG7 = ["GOOGL", "MSFT", "META", "AMZN", "NVDA", "TSLA", "AAPL"]
