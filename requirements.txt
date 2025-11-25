@@ -1,0 +1,4 @@
+yfinance
+tweepy
+schedule
+pytz
